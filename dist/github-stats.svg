@@ -17,7 +17,7 @@
   <style>
     @keyframes fadeL  { from { opacity:0; transform:translateX(-8px) } to { opacity:1; transform:translateX(0) } }
     @keyframes fadeR  { from { opacity:0; transform:translateX(8px)  } to { opacity:1; transform:translateX(0) } }
-    @keyframes ring   { from { stroke-dashoffset:188.49555921538757 } to { stroke-dashoffset:18.662926654988865 } }
+    @keyframes ring   { from { stroke-dashoffset:188.49555921538757 } to { stroke-dashoffset:18.737133122801932 } }
     @keyframes pop    { from { opacity:0; transform:scale(.5) } to { opacity:1; transform:scale(1) } }
     @keyframes barIn  { from { transform:scaleX(0) } to { transform:scaleX(1) } }
 
@@ -55,7 +55,7 @@
       <g class="fade-l" style="animation-delay:250ms">
         <circle cx="38" cy="114" r="4.5" fill="#3fb950" opacity="0.9"/>
         <text x="56" y="118.5" class="lbl">Total Commits (2026)</text>
-        <text x="300" y="118.5" class="val" text-anchor="end">811</text>
+        <text x="300" y="118.5" class="val" text-anchor="end">807</text>
       </g>
       <g class="fade-l" style="animation-delay:350ms">
         <circle cx="38" cy="148" r="4.5" fill="#6e40c9" opacity="0.9"/>
@@ -90,7 +90,7 @@
 
   <!-- Language bar -->
   <g clip-path="url(#bar-clip)" class="bar-group">
-    <rect x="435" y="65" width="180.38899999999998" height="10" fill="#f1e05a"/><rect x="615.389" y="65" width="51.986999999999995" height="10" fill="#3178c6"/><rect x="667.376" y="65" width="27.807000000000002" height="10" fill="#4F5D95"/><rect x="695.183" y="65" width="16.554" height="10" fill="#663399"/><rect x="711.737" y="65" width="10.415999999999999" height="10" fill="#e34c26"/><rect x="722.153" y="65" width="9.672" height="10" fill="#dea584"/>
+    <rect x="435" y="65" width="177.63" height="10" fill="#f1e05a"/><rect x="612.63" y="65" width="51.243" height="10" fill="#3178c6"/><rect x="663.873" y="65" width="27.403999999999996" height="10" fill="#4F5D95"/><rect x="691.277" y="65" width="16.306" height="10" fill="#663399"/><rect x="707.5830000000001" y="65" width="9.517" height="10" fill="#dea584"/><rect x="717.1000000000001" y="65" width="8.308" height="10" fill="#e34c26"/>
   </g>
 
   <!-- Language legend -->
@@ -98,32 +98,32 @@
       <g class="fade-r" style="animation-delay:400ms">
         <circle cx="435" cy="105" r="5" fill="#f1e05a"/>
         <text x="449" y="109" class="lname">JavaScript</text>
-        <text x="449" y="124" class="lpct">58.19%</text>
+        <text x="449" y="124" class="lpct">57.30%</text>
       </g>
       <g class="fade-r" style="animation-delay:480ms">
         <circle cx="435" cy="143" r="5" fill="#3178c6"/>
         <text x="449" y="147" class="lname">TypeScript</text>
-        <text x="449" y="162" class="lpct">16.77%</text>
+        <text x="449" y="162" class="lpct">16.53%</text>
       </g>
       <g class="fade-r" style="animation-delay:560ms">
         <circle cx="435" cy="181" r="5" fill="#4F5D95"/>
         <text x="449" y="185" class="lname">PHP</text>
-        <text x="449" y="200" class="lpct">8.97%</text>
+        <text x="449" y="200" class="lpct">8.84%</text>
       </g>
       <g class="fade-r" style="animation-delay:640ms">
         <circle cx="600" cy="105" r="5" fill="#663399"/>
         <text x="614" y="109" class="lname">CSS</text>
-        <text x="614" y="124" class="lpct">5.34%</text>
+        <text x="614" y="124" class="lpct">5.26%</text>
       </g>
       <g class="fade-r" style="animation-delay:720ms">
-        <circle cx="600" cy="143" r="5" fill="#e34c26"/>
-        <text x="614" y="147" class="lname">HTML</text>
-        <text x="614" y="162" class="lpct">3.36%</text>
+        <circle cx="600" cy="143" r="5" fill="#dea584"/>
+        <text x="614" y="147" class="lname">Rust</text>
+        <text x="614" y="162" class="lpct">3.07%</text>
       </g>
       <g class="fade-r" style="animation-delay:800ms">
-        <circle cx="600" cy="181" r="5" fill="#dea584"/>
-        <text x="614" y="185" class="lname">Rust</text>
-        <text x="614" y="200" class="lpct">3.12%</text>
+        <circle cx="600" cy="181" r="5" fill="#e34c26"/>
+        <text x="614" y="185" class="lname">HTML</text>
+        <text x="614" y="200" class="lpct">2.68%</text>
       </g>
 
 </svg>
