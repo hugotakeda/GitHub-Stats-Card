@@ -17,7 +17,7 @@
   <style>
     @keyframes fadeL  { from { opacity:0; transform:translateX(-8px) } to { opacity:1; transform:translateX(0) } }
     @keyframes fadeR  { from { opacity:0; transform:translateX(8px)  } to { opacity:1; transform:translateX(0) } }
-    @keyframes ring   { from { stroke-dashoffset:188.49555921538757 } to { stroke-dashoffset:18.737133122801932 } }
+    @keyframes ring   { from { stroke-dashoffset:188.49555921538757 } to { stroke-dashoffset:18.71852623787365 } }
     @keyframes pop    { from { opacity:0; transform:scale(.5) } to { opacity:1; transform:scale(1) } }
     @keyframes barIn  { from { transform:scaleX(0) } to { transform:scaleX(1) } }
 
@@ -55,7 +55,7 @@
       <g class="fade-l" style="animation-delay:250ms">
         <circle cx="38" cy="114" r="4.5" fill="#3fb950" opacity="0.9"/>
         <text x="56" y="118.5" class="lbl">Total Commits (2026)</text>
-        <text x="300" y="118.5" class="val" text-anchor="end">807</text>
+        <text x="300" y="118.5" class="val" text-anchor="end">808</text>
       </g>
       <g class="fade-l" style="animation-delay:350ms">
         <circle cx="38" cy="148" r="4.5" fill="#6e40c9" opacity="0.9"/>
@@ -90,7 +90,7 @@
 
   <!-- Language bar -->
   <g clip-path="url(#bar-clip)" class="bar-group">
-    <rect x="435" y="65" width="177.63" height="10" fill="#f1e05a"/><rect x="612.63" y="65" width="51.243" height="10" fill="#3178c6"/><rect x="663.873" y="65" width="27.403999999999996" height="10" fill="#4F5D95"/><rect x="691.277" y="65" width="16.306" height="10" fill="#663399"/><rect x="707.5830000000001" y="65" width="9.517" height="10" fill="#dea584"/><rect x="717.1000000000001" y="65" width="8.308" height="10" fill="#e34c26"/>
+    <rect x="435" y="65" width="177.227" height="10" fill="#f1e05a"/><rect x="612.227" y="65" width="51.119" height="10" fill="#3178c6"/><rect x="663.346" y="65" width="27.342" height="10" fill="#4F5D95"/><rect x="690.688" y="65" width="16.275" height="10" fill="#663399"/><rect x="706.963" y="65" width="9.486" height="10" fill="#dea584"/><rect x="716.449" y="65" width="9.052" height="10" fill="#e34c26"/>
   </g>
 
   <!-- Language legend -->
@@ -98,32 +98,32 @@
       <g class="fade-r" style="animation-delay:400ms">
         <circle cx="435" cy="105" r="5" fill="#f1e05a"/>
         <text x="449" y="109" class="lname">JavaScript</text>
-        <text x="449" y="124" class="lpct">57.30%</text>
+        <text x="449" y="124" class="lpct">57.17%</text>
       </g>
       <g class="fade-r" style="animation-delay:480ms">
         <circle cx="435" cy="143" r="5" fill="#3178c6"/>
         <text x="449" y="147" class="lname">TypeScript</text>
-        <text x="449" y="162" class="lpct">16.53%</text>
+        <text x="449" y="162" class="lpct">16.49%</text>
       </g>
       <g class="fade-r" style="animation-delay:560ms">
         <circle cx="435" cy="181" r="5" fill="#4F5D95"/>
         <text x="449" y="185" class="lname">PHP</text>
-        <text x="449" y="200" class="lpct">8.84%</text>
+        <text x="449" y="200" class="lpct">8.82%</text>
       </g>
       <g class="fade-r" style="animation-delay:640ms">
         <circle cx="600" cy="105" r="5" fill="#663399"/>
         <text x="614" y="109" class="lname">CSS</text>
-        <text x="614" y="124" class="lpct">5.26%</text>
+        <text x="614" y="124" class="lpct">5.25%</text>
       </g>
       <g class="fade-r" style="animation-delay:720ms">
         <circle cx="600" cy="143" r="5" fill="#dea584"/>
         <text x="614" y="147" class="lname">Rust</text>
-        <text x="614" y="162" class="lpct">3.07%</text>
+        <text x="614" y="162" class="lpct">3.06%</text>
       </g>
       <g class="fade-r" style="animation-delay:800ms">
         <circle cx="600" cy="181" r="5" fill="#e34c26"/>
         <text x="614" y="185" class="lname">HTML</text>
-        <text x="614" y="200" class="lpct">2.68%</text>
+        <text x="614" y="200" class="lpct">2.92%</text>
       </g>
 
 </svg>
